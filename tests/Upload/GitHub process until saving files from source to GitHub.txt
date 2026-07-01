@@ -1,0 +1,39 @@
+
+git config --global user.name "avi8084"
+git config --global user.email "avinashps8084@gmail.com"
+git config --list
+git init
+git remote add origin https://github.com/avi8084/Playwright-Framework     --> connect local repo to github-repo
+git add .   --->will add all project files to git staging  area
+or
+git add tests/example.spec.ts
+or
+git add tests/
+git commit -m "Initial Playwright framework upload"  -->  saving your code in git also every commit creates version in project(until now it is saved in local machine)
+git branch -M main  -->
+git push -u origin main  -->  commant used to send changes to github
+
+
+
+
+When new Automation Engineer joins ,how he needs to clone the project to his system
+git clone https://github.com/avi8084/Playwright-Framework
+npm install
+npx playwright install
+git status
+git add . or git add tests/IntegrationTesting/   --> any changes done to particular tests folder
+git commit -m "Adding Integration scenarios"
+git push origin main
+git fetch  -->checking for changes
+git pull  --->pulling changes to local machine
+
+
+
+Branches
+git branch  (to check branches)
+git branch feature/E2E-tests(to create branch)
+git checkout feature/E2E-tests(switch to particular branch)
+or
+git checkout -b feature/E2E-tests(create and switch to branch)
+git commit -m "AddedE2E-tests"  (before pushing we need to commit)
+git push origin feature/E2E-tests( push to github)
